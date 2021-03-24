@@ -1,5 +1,3 @@
-# Python
-
 To configure your Python project for fuzzing you need a harness function that calls the function you want to fuzz. Here is the outline of a harness function
 
 ```python3
